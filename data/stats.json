@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:45:05.455Z",
+  "updatedAt": "2027-01-01T22:44:48.504Z",
   "current": {
     "kharkivStrikes": 0,
     "regionStrikes": 0,
@@ -15,7 +15,7 @@
   "periods": {
     "current": {
       "start": "2027-01-01T06:00:00.000Z",
-      "end": "2027-01-01T16:45:05.455Z"
+      "end": "2027-01-01T22:44:48.504Z"
     },
     "previous": {
       "start": "2026-12-31T06:00:00.000Z",
